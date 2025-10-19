@@ -15,3 +15,4 @@ const server = http.createServer((req, res) => {
 server.listen(3000, () => {				//server.listen command keeps the server running. res.end() is used to end the response once finished.
     console.log('Server is listening on port 3000');
 }); 
+//abc
